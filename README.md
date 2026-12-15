@@ -1,2 +1,95 @@
-# Animation_AtomH
-Este script de Python genera una animación de video que visualiza las densidades de probabilidad electrónica de orbitales de hidrógeno en una sección transversal 2D (plano x-z, con φ=0). El video muestra transiciones suaves entre 19 estados cuánticos diferentes, animando la superposición coherente entre cada par de estados consecutivos.
+# Visualización Animada de Orbitales de Hidrógeno
+
+Animación en Python que muestra la evolución de la densidad de probabilidad
+electrónica |Ψ(r,t)|² de orbitales del átomo de hidrógeno, con transiciones
+suaves entre estados cuánticos.
+
+## Descripción
+
+El script resuelve la ecuación de Schrödinger del átomo de hidrógeno en
+unidades atómicas y renderiza una sección transversal 2D (plano x-z, φ=0)
+de la densidad electrónica. Las transiciones entre estados se animan
+mediante superposiciones coherentes:
+
+    ψ_total(t) = cos(α)·ψ₁(t) + sin(α)·ψ₂(t)
+
+donde α varía suavemente de 0 a π/2, y cada función de onda incluye su
+fase temporal exp(-i·Eₙ·t).
+
+## Características
+
+- 19 estados cuánticos: desde (1,0,0) hasta orbitales 4f
+- Escala logarítmica de densidad (cmap `magma`)
+- 60 fps, 1080 frames totales (~18 segundos de video)
+- Fondo negro, alta resolución (200 dpi)
+- Título dinámico con (n, l, m)
+- Salida: `hidrogeno.mp4`
+
+## Requisitos
+
+- Python 3.8+
+- numpy
+- matplotlib
+- scipy
+- **ffmpeg** (instalado en el sistema y accesible en PATH)
+
+Instalación de dependencias Python:
+
+```bash
+pip install numpy matplotlib scipy
+```
+
+Instalación de ffmpeg (según sistema operativo):
+
+```bash
+# Ubuntu / Debian
+sudo apt install ffmpeg
+
+# macOS
+brew install ffmpeg
+
+# Windows (con chocolatey)
+choco install ffmpeg
+```
+
+## Uso
+
+```bash
+python code.py
+```
+
+El script:
+1. Calcula las funciones de onda en una malla 300×300
+2. Genera la animación frame a frame
+3. Guarda `hidrogeno.mp4` en el directorio actual
+4. Muestra la figura al finalizar
+
+## Parámetros configurables
+
+| Variable | Valor por defecto | Descripción |
+|---|---|---|
+| `grid_size` | 300 | Resolución de la malla 2D |
+| `r_max` | 30.0 | Radio máximo (en a₀) |
+| `frames_per_transition` | 60 | Frames por transición (~1 s) |
+| `VMIN_LOG` / `VMAX_LOG` | 1e-6 / 1e-2 | Rango de la escala log |
+| `states` | lista de 19 tuplas | Estados (n, l, m) a recorrer |
+| `dpi` | 200 | Resolución del video |
+| `fps` | 60 | Cuadros por segundo |
+
+## Fundamento físico
+
+- **Unidades atómicas**: a₀ = 1, ℏ = mₑ = e = 1
+- **Energía**: Eₙ = -1/(2n²) Hartrees
+- **Parte radial**: R(r) = N·ρˡ·e^(-ρ/2)·L_{n-l-1}^{2l+1}(ρ), con ρ = 2r/(na₀)
+- **Parte angular**: armónicos esféricos Yₗᵐ(θ, φ)
+- **Fase temporal**: exp(-i·Eₙ·t)
+
+## Notas
+
+- El renderizado completo puede tardar varios minutos dependiendo del CPU.
+- Si `ffmpeg` no está en el PATH, `ani.save()` lanzará un error.
+- Para previsualizar sin guardar, comenta la línea `ani.save(...)`.
+
+## Licencia
+
+Uso libre para fines educativos.
