@@ -12,7 +12,7 @@ $$
 \psi_{\text{total}}(t) = \cos(\alpha)\cdot\psi_1(t) + \sin(\alpha)\cdot\psi_2(t)
 $$
 
-donde $\alpha$ varía suavemente de $0$ a $\pi/2$, y cada función de onda incluye su fase temporal $e^{-i\cdotE_n\cdott}$.
+donde $\alpha$ varía suavemente de $0$ a $\pi/2$, y cada función de onda incluye su fase temporal $e^{-i \cdot E_n \cdot t}$.
 
 ## Características
 
