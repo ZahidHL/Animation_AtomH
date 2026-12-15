@@ -80,7 +80,7 @@ El script:
 
 ## Fundamento físico
 
-- **Unidades atómicas**: a₀ = 1, ℏ = mₑ = e = 1
+- **Unidades atómicas**: $a_0=1$ a₀ = 1, ℏ = mₑ = e = 1
 - **Energía**: Eₙ = -1/(2n²) Hartrees
 - **Parte radial**: R(r) = N·ρˡ·e^(-ρ/2)·L_{n-l-1}^{2l+1}(ρ), con ρ = 2r/(na₀)
 - **Parte angular**: armónicos esféricos Yₗᵐ(θ, φ)
