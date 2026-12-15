@@ -1,6 +1,6 @@
 # Visualización Animada de Orbitales de Hidrógeno
 
-Animación en Python que muestra la evolución de la densidad de probabilidad electrónica $\abs(\Psi(r, t))^2$ |Ψ(r,t)|² de orbitales del átomo de hidrógeno, con transiciones
+Animación en Python que muestra la evolución de la densidad de probabilidad electrónica ${\abs(\Psi(r, t))}^2$ de orbitales del átomo de hidrógeno, con transiciones
 suaves entre estados cuánticos.
 
 https://www.instagram.com/reel/DbqZ9_Muz07/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==
