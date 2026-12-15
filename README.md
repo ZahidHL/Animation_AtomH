@@ -1,23 +1,18 @@
 # Visualización Animada de Orbitales de Hidrógeno
 
-Animación en Python que muestra la evolución de la densidad de probabilidad electrónica ${|\Psi(r, t)|}^2$ de orbitales del átomo de hidrógeno, con transiciones
-suaves entre estados cuánticos.
+Animación en Python que muestra la evolución de la densidad de probabilidad electrónica ${|\Psi(r, t)|}^2$ de orbitales del átomo de hidrógeno, con transiciones suaves entre estados cuánticos.
 
 https://www.instagram.com/reel/DbqZ9_Muz07/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==
 
 ## Descripción
 
-El script resuelve la ecuación de Schrödinger del átomo de hidrógeno en
-unidades atómicas y renderiza una sección transversal 2D (plano x-z, φ=0)
-de la densidad electrónica. Las transiciones entre estados se animan
-mediante superposiciones coherentes:
+El script resuelve la ecuación de Schrödinger del átomo de hidrógeno en unidades atómicas y renderiza una sección transversal 2D (plano $xz$, $\phi =0$) de la densidad electrónica. Las transiciones entre estados se animan mediante superposiciones coherentes:
 
 $$
 \psi_{\text{total}}(t) = \cos(\alpha)\,\psi_1(t) + \sin(\alpha)\,\psi_2(t)
 $$
 
-donde α varía suavemente de 0 a π/2, y cada función de onda incluye su
-fase temporal exp(-i·Eₙ·t).
+donde $\alpha$ varía suavemente de $0$ a $\pi/2$, y cada función de onda incluye su fase temporal $\exp(-i\,E_n\,t)$.
 
 ## Características
 
