@@ -9,10 +9,10 @@ https://www.instagram.com/reel/DbqZ9_Muz07/?utm_source=ig_web_copy_link&dmpr=MzR
 El script resuelve la ecuación de Schrödinger del átomo de hidrógeno en unidades atómicas y renderiza una sección transversal 2D (plano $xz$, $\phi =0$) de la densidad electrónica. Las transiciones entre estados se animan mediante superposiciones coherentes:
 
 $$
-\psi_{\text{total}}(t) = \cos(\alpha)\,\psi_1(t) + \sin(\alpha)\,\psi_2(t)
+\psi_{\text{total}}(t) = \cos(\alpha) \psi_1(t) + \sin(\alpha) \psi_2(t)
 $$
 
-donde $\alpha$ varía suavemente de $0$ a $\pi/2$, y cada función de onda incluye su fase temporal $\exp(-i\,E_n\,t)$.
+donde $\alpha$ varía suavemente de $0$ a $\pi/2$, y cada función de onda incluye su fase temporal $\e^{-i E_n t}$.
 
 ## Características
 
