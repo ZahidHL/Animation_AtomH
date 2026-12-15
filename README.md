@@ -67,19 +67,19 @@ El script:
 | Variable | Valor por defecto | Descripción |
 |---|---|---|
 | `grid_size` | 300 | Resolución de la malla 2D |
-| `r_max` | 30.0 | Radio máximo (en $a_0$) |
-| `frames_per_transition` | 60 | Frames por transición ($~1 s$) |
-| `VMIN_LOG` / `VMAX_LOG` | 1e-6 / 1e-2 | Rango de la escala $log$ |
-| `states` | lista de 19 tuplas | Estados $(n, l, m)$ a recorrer |
+| `r_max` | 30.0 | Radio máximo (en $$a_0$$) |
+| `frames_per_transition` | 60 | Frames por transición ($$~1 s$$) |
+| `VMIN_LOG` / `VMAX_LOG` | 1e-6 / 1e-2 | Rango de la escala $$log$$ |
+| `states` | lista de 19 tuplas | Estados $$(n, l, m)$$ a recorrer |
 | `dpi` | 200 | Resolución del video |
 | `fps` | 60 | Cuadros por segundo |
 
 ## Fundamento físico
 
-- **Unidades atómicas**: $a_0=1, \hbar = m_e = e = 1$
-- **Energía**: $E_n = \frac{-1}{2n^2}$ Hartrees
-- **Parte radial**: R(r) = N·ρˡ·e^(-ρ/2)·L_{n-l-1}^{2l+1}(ρ), con ρ = 2r/(na₀)
-- **Parte angular**: armónicos esféricos Yₗᵐ(θ, φ)
+- **Unidades atómicas**: $$a_0=1, \hbar = m_e = e = 1$$
+- **Energía**: $$E_n = -\frac{1}{2n^2}\ \text{Hartrees}$$
+- **Parte radial**: $$R_{nl}(r) = N\,\rho^l\,e^{-\rho/2}\,L_{n-l-1}^{2l+1}(\rho), \quad \rho = \frac{2r}{n a_0}$$
+- **Parte angular**: armónicos esféricos $$|\Psi(r,t)|^2 = |R_{nl}(r)\,Y_l^m(\theta,\phi)\,e^{-iE_n t}|^2$$
 - **Fase temporal**: exp(-i·Eₙ·t)
 
 ## Notas
