@@ -16,11 +16,11 @@ donde $\alpha$ varía suavemente de $0$ a $\pi/2$, y cada función de onda inclu
 
 ## Características
 
-- 19 estados cuánticos: desde (1,0,0) hasta orbitales 4f
+- 19 estados cuánticos: desde $(1, 0, 0)$ hasta orbitales $4f$
 - Escala logarítmica de densidad (cmap `magma`)
-- 60 fps, 1080 frames totales (~18 segundos de video)
+- 60 fps, 1080 frames totales ($\approx 18$ segundos de video)
 - Fondo negro, alta resolución (200 dpi)
-- Título dinámico con (n, l, m)
+- Título dinámico con $(n, l, m)$
 - Salida: `hidrogeno.mp4`
 
 ## Requisitos
