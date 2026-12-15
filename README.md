@@ -4,6 +4,8 @@ Animación en Python que muestra la evolución de la densidad de probabilidad
 electrónica |Ψ(r,t)|² de orbitales del átomo de hidrógeno, con transiciones
 suaves entre estados cuánticos.
 
+https://www.instagram.com/reel/DbqZ9_Muz07/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==
+
 ## Descripción
 
 El script resuelve la ecuación de Schrödinger del átomo de hidrógeno en
