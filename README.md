@@ -12,7 +12,7 @@ $$
 \psi_{\text{total}}(t) = \cos(\alpha)\cdot\psi_1(t) + \sin(\alpha)\cdot\psi_2(t)
 $$
 
-donde $\alpha$ varía suavemente de $0$ a $\pi/2$, y cada función de onda incluye su fase temporal $e^{-i \cdot E_n \cdot t}$.
+donde $\alpha$ varía suavemente de $0$ a $\pi/2$, y cada función de onda incluye su fase temporal $$e^{-i \cdot E_n \cdot t}$$.
 
 ## Características
 
@@ -80,7 +80,7 @@ El script:
 - **Energía**: $$E_n = -\frac{1}{2n^2}\ \text{Hartrees}$$
 - **Parte radial**: $$R_{nl}(r) = N\,\rho^l\,e^{-\rho/2}\,L_{n-l-1}^{2l+1}(\rho), \quad \rho = \frac{2r}{n a_0}$$
 - **Parte angular**: armónicos esféricos $$|\Psi(r,t)|^2 = |R_{nl}(r)\,Y_l^m(\theta,\phi)\,e^{-iE_n t}|^2$$
-- **Fase temporal**: $\exp(-i·Eₙ·t)\$
+- **Fase temporal**: $$e^{-i \cdot E_n \cdot t}$$
 
 ## Notas
 
