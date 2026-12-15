@@ -80,7 +80,7 @@ El script:
 - **Energía**: $$E_n = -\frac{1}{2n^2}\ \text{Hartrees}$$
 - **Parte radial**: $$R_{nl}(r) = N\,\rho^l\,e^{-\rho/2}\,L_{n-l-1}^{2l+1}(\rho), \quad \rho = \frac{2r}{n a_0}$$
 - **Parte angular**: armónicos esféricos $$|\Psi(r,t)|^2 = |R_{nl}(r)\,Y_l^m(\theta,\phi)\,e^{-iE_n t}|^2$$
-- **Fase temporal**: exp(-i·Eₙ·t)
+- **Fase temporal**: $\exp(-i·Eₙ·t)\$
 
 ## Notas
 
