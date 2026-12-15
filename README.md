@@ -13,6 +13,8 @@ unidades atómicas y renderiza una sección transversal 2D (plano x-z, φ=0)
 de la densidad electrónica. Las transiciones entre estados se animan
 mediante superposiciones coherentes:
 
+    $\psi_{total}(t) = cos(\alpha)\cdot\psi_1(t) + sin(\alpha)\cdot\psi_2(t)$
+
     ψ_total(t) = cos(α)·ψ₁(t) + sin(α)·ψ₂(t)
 
 donde α varía suavemente de 0 a π/2, y cada función de onda incluye su
